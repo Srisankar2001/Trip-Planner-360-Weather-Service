@@ -29,7 +29,7 @@ export class WeatherService implements OnModuleInit {
     //   return new ResponseDto(false, 'ERROR', null);
     // }
 
-    // await new Promise((resolve) => setTimeout(resolve, this.delay));
+    //await new Promise((resolve) => setTimeout(resolve, this.delay));
 
     if (!date) {
       return new ResponseDto(false, 'Missing required query parameters', null);
